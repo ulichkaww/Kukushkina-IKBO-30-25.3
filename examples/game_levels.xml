@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="title">
+    <string>Лабиринт</string>
+  </constant>
+  <constant name="lives">
+    <number>3</number>
+  </constant>
+  <constant name="startPosition">
+    <array>
+      <number>1</number>
+      <number>-1</number>
+    </array>
+  </constant>
+  <constant name="levels">
+    <array>
+      <array>
+        <string>easy</string>
+        <number>10</number>
+        <array>
+          <number>1</number>
+          <number>2</number>
+          <number>3</number>
+        </array>
+      </array>
+      <array>
+        <string>hard</string>
+        <number>50</number>
+        <array>
+          <number>1</number>
+          <number>-1</number>
+        </array>
+      </array>
+    </array>
+  </constant>
+  <constant name="profile">
+    <array>
+      <string>Лабиринт</string>
+      <number>3</number>
+      <array>
+        <array>
+          <string>easy</string>
+          <number>10</number>
+          <array>
+            <number>1</number>
+            <number>2</number>
+            <number>3</number>
+          </array>
+        </array>
+        <array>
+          <string>hard</string>
+          <number>50</number>
+          <array>
+            <number>1</number>
+            <number>-1</number>
+          </array>
+        </array>
+      </array>
+    </array>
+  </constant>
+</config>

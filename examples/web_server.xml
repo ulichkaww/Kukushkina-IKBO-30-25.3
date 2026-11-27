@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="port">
+    <number>8080</number>
+  </constant>
+  <constant name="host">
+    <string>localhost</string>
+  </constant>
+  <constant name="workers">
+    <number>4</number>
+  </constant>
+  <constant name="limits">
+    <array>
+      <number>4</number>
+      <number>100</number>
+      <number>-1</number>
+      <number>0</number>
+    </array>
+  </constant>
+  <constant name="address">
+    <array>
+      <string>localhost</string>
+      <number>8080</number>
+    </array>
+  </constant>
+  <constant name="allowedMethods">
+    <array>
+      <string>GET</string>
+      <string>POST</string>
+      <string>PUT</string>
+    </array>
+  </constant>
+  <constant name="maintenance">
+    <array>
+      <string>night</string>
+      <array>
+        <number>2</number>
+        <number>4</number>
+      </array>
+    </array>
+  </constant>
+</config>
